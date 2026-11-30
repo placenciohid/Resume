@@ -1,2 +1,4 @@
 # Stable bytes for cross-platform data provenance.
 *.csv text eol=lf
+*.jsonl text eol=lf
+*.tsv text eol=lf

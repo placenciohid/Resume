@@ -1,26 +1,18 @@
-# Forecasting and planning in mining operations
+# Production forecasting over a 365-day horizon
 
-**Turn a view of future production into something a planning team can use—and evaluate it against the information available at the time.**
+At Rio Tinto’s Borates Digital team, I developed a **365-day production forecasting pipeline using a Temporal Fusion Transformer**, with **21% lower forecast error against the prior baseline**. The work supported year-ahead production planning.
 
-At Rio Tinto’s Borates Digital team, I developed a 365-day production forecasting pipeline using a Temporal Fusion Transformer and rebuilt an annual planning optimization model in Python. In Commercial Services, I later developed a seven-day cash-receivables forecasting proof of concept. These are related decision problems with different horizons, inputs, and definitions of success.
+## My contribution and the planning question
 
-## Professional work: the decision behind each model
+I worked on data preparation, the multi-horizon forecasting pipeline and evaluation against the earlier baseline. The horizon matters: historical observations, static attributes and information known in advance have different roles. A future input should only be supplied to a forecast if it would actually be available at the time the forecast is issued.
 
-| Work | My contribution | Reported result |
-| --- | --- | --- |
-| Year-ahead production forecasting | Data preparation, a Temporal Fusion Transformer pipeline, and evaluation against the prior baseline | 21% lower forecast error over a 365-day forecasting horizon |
-| Annual planning optimization | Rebuilt a legacy Excel EBITDA optimization model as a Python linear program in Palantir Foundry | $746K in confirmed savings identified |
-| Near-term cash forecasting | Developed a seven-day receivables forecasting proof of concept and evaluated it in a four-week trial | Completed trial supplied a basis for the team to advance the work |
+The [Temporal Fusion Transformer paper](https://arxiv.org/abs/1912.09363) describes that distinction. The model's parameter count alone does not explain whether its forecast is useful to a planner; evaluation by horizon and against a simple baseline is more informative.
 
-The planning model also surfaced a $7.3M over-commitment diagnostic. That is a planning exposure identified, separate from the $746K savings figure. Neither number is an output of the public example below.
+## Outcome and scope
 
-### Why these are different problems
+The 21% is the reported relative forecast-error improvement from the professional project. Internal data and the training pipeline are not reproduced here. The independently runnable example below demonstrates the evaluation contract on fictional observations; its numbers are separate.
 
-A production forecast estimates what may happen. A planning optimizer chooses among feasible actions given an objective and constraints. A cash forecast adds another complication: an invoice's due date and its actual payment date can differ. Treating all three as a single accuracy exercise hides the business decision.
-
-For the production work, a multi-horizon model was relevant because the planning question extended across a year. The [Temporal Fusion Transformer paper](https://arxiv.org/abs/1912.09363) distinguishes historical observations, known future inputs, and static attributes. That distinction is useful before training: a feature should only be available at a future horizon if the business would actually know it when the forecast is issued.
-
-For optimization, the core work was making the objective and constraints explicit in code. A financially attractive solution is useful only when it respects the operating constraints. The public scheduling project [develops that idea separately](../optimization/).
+The annual planning optimizer and cash-receivables trial have their own decisions and results: [Annual planning optimization](../planning-optimization/) and [Cash forecasting trial](../cash-forecasting/).
 
 ## Public implementation: an inspectable forecasting evaluation
 

@@ -6,9 +6,10 @@
 | --- | --- | --- |
 | Applying data science in mining | [Forecasting case](../projects/forecasting/) | `demo.py`, per-origin predictions in `results.json`, and the linked planning discussion |
 | Connecting process improvement and financial controls | [Collections case](../projects/commercial-reporting/) | Whole-document matching, decimal arithmetic, and duplicate/currency tests |
-| Building a usable AI information product | [Knowledge search](../projects/knowledge-search/) | Source contract, retrieval stages, rank fusion, and no-evidence behavior |
+| Building a usable AI information product | [Knowledge search](../projects/knowledge-search/) | `evaluate.py`, 300-query results, browser demo, and the smaller source-traceability reference |
 | Evaluation judgment | [Wine model comparison](../projects/wine-neural-networks/) | Grouped folds, training-only pipelines, probability-based metrics, and the decision to favor the simpler baseline |
 | Handling operational data | [Event prediction](../projects/event-prediction/) | Observation dates, outcome windows, current-state versus future-target logic |
+| Rebuilding a business planning model | [Planning case](../projects/planning-optimization/) | Financial objective, constraint review, and linked public optimization implementation |
 | Mathematical modeling | [Optimization](../projects/optimization/) | Objective, feasibility, exact reference, and comparison against the same constraints |
 | Research interpretation | [Grouped experiments](../projects/clustering-noncompliance/) | Why uncertainty changes and why the incremental comparison needs its own numerator |
 | Systems integration | [Dynamic Zoom](../projects/dynamic-zoom/) | Freshness versus completeness, bounded buffering, frame accounting, and upstream collaboration |
