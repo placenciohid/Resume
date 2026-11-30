@@ -5,19 +5,31 @@ I work with operations and commercial teams to improve how work is planned, unde
 
 This repository collects professional case accounts and independent technical studies. The articles describe the problem, my contribution, and the results. Public examples use generated data where the original work belongs to an employer.
 
-**[Portfolio website](https://placenciohid.github.io/) · [Experience & education](docs/experience.md) · [LinkedIn](https://www.linkedin.com/in/darioplacencio/) · [Contact](mailto:darioplacenciohidalgo@gmail.com)**
+**[Download résumé](https://placenciohid.github.io/assets/resume/Dario-Placencio-Resume.pdf) · [Portfolio website](https://placenciohid.github.io/) · [Experience & education](docs/experience.md) · [LinkedIn](https://www.linkedin.com/in/darioplacencio/) · [Contact](mailto:darioplacenciohidalgo@gmail.com)**
 
 ## Professional work
 
-### Forecasting and planning decisions
+### Production forecasting
 
-At Rio Tinto's Borates Digital team, I developed a **365-day production forecast with 21% lower error** against the prior baseline and rebuilt an annual planning model in Python, identifying **$746K in confirmed savings**. More recently, I completed a short-horizon cash-forecasting proof of concept in Commercial Services. The article separates those decisions and opens up an independently runnable forecasting evaluation.
+Developed a **365-day production forecast with 21% lower error** against the prior baseline. The case explains the evaluation design and links to a runnable rolling-origin reference.
 
 **[Case study & public implementation →](projects/forecasting/)**
 
+### Annual planning optimization
+
+Rebuilt a legacy Excel planning model as a Python linear program, identifying **$746K in confirmed savings** and a separate **$7.3M over-commitment diagnostic**.
+
+**[Read the planning case →](projects/planning-optimization/)**
+
+### Cash forecasting trial
+
+Developed a seven-day receivables forecasting proof of concept and evaluated it over four weeks. This is a completed trial, with the status and limits described in the case.
+
+**[Read the cash-forecasting case →](projects/cash-forecasting/)**
+
 ### AI search for technical knowledge
 
-I engineered a knowledge-search platform over **300,000+ documents**, adopted by **four teams**, combining document extraction with hybrid retrieval. The public companion shows how to preserve evidence through chunking, ranking, fusion, and source-linked results.
+I engineered a knowledge-search platform over **300,000+ documents**, adopted by **four teams**, combining document extraction with hybrid retrieval. The public companion includes a **5,183-document, 300-query retrieval evaluation** and a browser demo, alongside the small reference for ranking and source traceability.
 
 **[Case study & public implementation →](projects/knowledge-search/)**
 
@@ -66,10 +78,11 @@ python projects/dynamic-zoom/demo.py
 python -m unittest discover -s tests -v
 ```
 
-For the four maintained real-data analyses, use Python 3.11+ and the optional environment:
+For the retrieval benchmark and four maintained real-data analyses, use Python 3.11+ and the optional environment:
 
 ```bash
 python -m pip install -r requirements-analysis.txt
+python projects/knowledge-search/evaluate.py
 python projects/play-store-reviews/analyze.py
 python projects/wine-clustering/analyze.py
 python projects/wine-neural-networks/analyze.py
