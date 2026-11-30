@@ -21,12 +21,6 @@ Rebuilt a legacy Excel planning model as a Python linear program, identifying **
 
 **[Read the planning case →](projects/planning-optimization/)**
 
-### Cash forecasting trial
-
-Developed a seven-day receivables forecasting proof of concept and evaluated it over four weeks. This is a completed trial, with the status and limits described in the case.
-
-**[Read the cash-forecasting case →](projects/cash-forecasting/)**
-
 ### AI search for technical knowledge
 
 I engineered a knowledge-search platform over **300,000+ documents**, adopted by **four teams**, combining document extraction with hybrid retrieval. The public companion includes a **5,183-document, 300-query retrieval evaluation** and a browser demo, alongside the small reference for ranking and source traceability.
@@ -39,11 +33,7 @@ I delivered Atlantic Aluminium collections reporting, an **hourly receivables-ag
 
 **[Case study & public implementation →](projects/commercial-reporting/)**
 
-### Process improvement and delivery
-
-At BHP, I investigated Americas payroll issues and developed an opportunity assessment that secured more than $5M in technology investment. Other assignments included delivery coordination for a mining asset-health initiative and simplification of a training library.
-
-**[Read the case account →](projects/process-improvement/)**
+Further professional cases: [Process improvement and delivery at BHP](projects/process-improvement/) · [Completed cash-forecasting trial](projects/cash-forecasting/).
 
 The professional outcomes above describe separate work experience. The public companions use generated or fictional inputs so the implementation can be reviewed without employer datasets or source code.
 
