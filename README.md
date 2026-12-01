@@ -3,9 +3,15 @@
 
 I work with operations and commercial teams to improve how work is planned, understood, and carried out. My experience spans process improvement and digital delivery at BHP, data science in Rio Tinto's Borates Digital team, and operational excellence in Commercial Services.
 
-This repository collects professional case accounts and independent technical studies. The articles describe the problem, my contribution, and the results. Public examples use generated data where the original work belongs to an employer.
+This repository brings together professional case studies and runnable technical work. Each case explains the business problem, my contribution and the result. Public implementations use fictional examples or attributed public datasets; employer data and code are kept separate.
 
 **[Download résumé](https://placenciohid.github.io/assets/resume/Dario-Placencio-Resume.pdf) · [Portfolio website](https://placenciohid.github.io/) · [Experience & education](docs/experience.md) · [LinkedIn](https://www.linkedin.com/in/darioplacencio/) · [Contact](mailto:darioplacenciohidalgo@gmail.com)**
+
+## Start here
+
+- **Business impact:** [production forecasting](projects/forecasting/) and [annual planning optimization](projects/planning-optimization/).
+- **Try something:** [search 200 public abstracts in your browser](https://placenciohid.github.io/demos/evidence-search.html), then [inspect the full retrieval evaluation](projects/knowledge-search/).
+- **Inspect the implementation:** [receivables and payment-matching logic](projects/commercial-reporting/demo.py), with [saved results](projects/commercial-reporting/results.json).
 
 ## Professional work
 
@@ -35,7 +41,7 @@ I delivered Atlantic Aluminium collections reporting, an **hourly receivables-ag
 
 Further professional cases: [Process improvement and delivery at BHP](projects/process-improvement/) · [Completed cash-forecasting trial](projects/cash-forecasting/).
 
-The professional outcomes above describe separate work experience. The public companions use generated or fictional inputs so the implementation can be reviewed without employer datasets or source code.
+Professional outcomes and public-example results are identified separately in each case. The search benchmark uses attributed SciFact records; the forecasting, planning and collections companions use fictional inputs.
 
 ## Implementations & studies
 
@@ -91,4 +97,4 @@ I hold a **master's in Machine Learning & Signal Processing** and a **master's i
 
 Original notebooks and research scripts remain in each project's `legacy/` folder. Maintained implementations sit beside them with current articles and saved results. [Earlier file locations](docs/earlier-file-locations.md) preserve the migration trail; [the archive index](archive/) locates additional historical material.
 
-The repository is provided for portfolio review and retains its existing licensing status. Third-party datasets and referenced implementations retain their own terms; the [included UCI wine data](data/public/) is attributed under CC BY 4.0.
+The repository is provided for portfolio review and retains its existing licensing status. Third-party datasets and referenced implementations retain their own terms: [UCI wine data](data/public/) is attributed under CC BY 4.0 and [SciFact records](data/public/scifact/) under CC BY-SA 4.0.
