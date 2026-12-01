@@ -37,13 +37,15 @@ I engineered a knowledge-search platform over **300,000+ documents**, adopted by
 
 ### Collections reporting and historical balances
 
-I delivered Atlantic Aluminium collections reporting, an **hourly receivables-aging feed**, and reconciliation views. The article explains the calculation choices behind a useful operational view: currency separation, reporting dates, document-level matching, and avoiding double-counted payment values.
+I delivered Atlantic Aluminium collections reporting and an **hourly receivables-aging feed**. The case now explains current and month-end positions, scoped credit netting and source-status exceptions. Its public companion reconstructs historical balances without combining currencies or hiding unresolved rows.
 
 **[Case study & public implementation →](projects/commercial-reporting/)**
 
-**[Payment reconciliation and exception review →](projects/payment-reconciliation/)**
+### Payment reconciliation and exception review
 
-The separate payment case traces whole-payment gates, incomplete source evidence, extracted totals and accounting clearing status through a runnable review example.
+Developed a shared remittance-review workflow connecting payment documents, invoice comparisons and exceptions. The independent example traces whole-payment gates, incomplete source evidence, extracted totals and accounting clearing status.
+
+**[Case study & runnable payment review →](projects/payment-reconciliation/)**
 
 Further professional cases: [Process improvement and delivery at BHP](projects/process-improvement/) · [Cash-forecasting trial and dated invoice example](projects/cash-forecasting/).
 
