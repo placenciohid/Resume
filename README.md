@@ -35,11 +35,17 @@ I engineered a knowledge-search platform over **300,000+ documents**, adopted by
 
 **[Case study & public implementation →](projects/knowledge-search/)**
 
-### Collections reporting and reconciliation
+### Collections reporting and historical balances
 
-I delivered Atlantic Aluminium collections reporting, an **hourly receivables-aging feed**, and reconciliation views. The article explains the calculation choices behind a useful operational view: currency separation, reporting dates, document-level matching, and avoiding double-counted payment values.
+I delivered Atlantic Aluminium collections reporting and an **hourly receivables-aging feed**. The case now explains current and month-end positions, scoped credit netting and source-status exceptions. Its public companion reconstructs historical balances without combining currencies or hiding unresolved rows.
 
 **[Case study & public implementation →](projects/commercial-reporting/)**
+
+### Payment reconciliation and exception review
+
+Developed a shared remittance-review workflow connecting payment documents, invoice comparisons and exceptions. The independent example traces whole-payment gates, incomplete source evidence, extracted totals and accounting clearing status.
+
+**[Case study & runnable payment review →](projects/payment-reconciliation/)**
 
 Further professional cases: [Process improvement and delivery at BHP](projects/process-improvement/) · [Cash-forecasting trial and dated invoice example](projects/cash-forecasting/).
 
@@ -69,12 +75,13 @@ git clone https://github.com/placenciohid/Resume.git
 cd Resume
 ```
 
-Nine compact references run on Python 3.10+ with no packages or accounts:
+Ten compact references run on Python 3.10+ with no packages or accounts:
 
 ```bash
 python projects/forecasting/demo.py
 python projects/cash-forecasting/demo.py
 python projects/commercial-reporting/demo.py
+python projects/payment-reconciliation/demo.py
 python projects/knowledge-search/demo.py
 python projects/optimization/demo.py
 python projects/event-prediction/demo.py
@@ -95,6 +102,8 @@ python projects/wine-clustering/analyze.py
 python projects/wine-neural-networks/analyze.py
 python projects/spaceship-titanic/analyze.py
 ```
+
+Additional control examples run with `python projects/commercial-reporting/reporting_controls.py` and `python projects/knowledge-search/ingestion.py`. They retain their own saved positions and ingestion manifests.
 
 Every analysis records its dataset hash, package versions, split definition, and metrics. `--write` explicitly refreshes its saved result. [The reviewer guide](docs/reviewer-guide.md) points to the most useful files; [the evidence notes](docs/evidence.md) distinguish professional outcomes, rerun analyses, and historical outputs.
 

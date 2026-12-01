@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | Applying data science in mining | [Forecasting case](../projects/forecasting/) | `demo.py`, per-origin predictions in `results.json`, and the linked planning discussion |
 | Connecting process improvement and financial controls | [Collections case](../projects/commercial-reporting/) | Whole-document matching, decimal arithmetic, and duplicate/currency tests |
+| Reviewing whole payments | [Payment reconciliation](../projects/payment-reconciliation/) | Whole-document gates, Unknown states, source clearing versus bank evidence and one-count-per-document totals |
 | Building a usable AI information product | [Knowledge search](../projects/knowledge-search/) | `evaluate.py`, 300-query results, browser demo, and the smaller source-traceability reference |
 | Evaluation judgment | [Wine model comparison](../projects/wine-neural-networks/) | Grouped folds, training-only pipelines, probability-based metrics, and the decision to favor the simpler baseline |
 | Handling operational data | [Event prediction](../projects/event-prediction/) | Observation dates, outcome windows, current-state versus future-target logic |

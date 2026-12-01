@@ -1,0 +1,323 @@
+{
+  "scope": "Fictional balances, not actual collections or savings",
+  "positions": [
+    {
+      "as_of": "2026-01-31",
+      "category": "sundry",
+      "basis": "Resolved source rows only; unresolved rows remain in review",
+      "complete": false,
+      "accounts": [
+        {
+          "tenant": "T",
+          "company": "A",
+          "customer": "Blue",
+          "currency": "USD",
+          "gross_overdue": "500.00",
+          "available_credit": "0",
+          "deducted_credit": "0",
+          "surplus_credit": "0",
+          "net_overdue": "500.00",
+          "invoice_keys": [
+            [
+              "T",
+              "A",
+              "2026",
+              "D3",
+              "1"
+            ]
+          ],
+          "credit_keys": []
+        },
+        {
+          "tenant": "T",
+          "company": "A",
+          "customer": "Red",
+          "currency": "CAD",
+          "gross_overdue": "600.00",
+          "available_credit": "700.00",
+          "deducted_credit": "600.00",
+          "surplus_credit": "100.00",
+          "net_overdue": "0.00",
+          "invoice_keys": [
+            [
+              "T",
+              "A",
+              "2026",
+              "D2",
+              "1"
+            ]
+          ],
+          "credit_keys": [
+            [
+              "T",
+              "A",
+              "2026",
+              "C3",
+              "1"
+            ]
+          ]
+        },
+        {
+          "tenant": "T",
+          "company": "A",
+          "customer": "Red",
+          "currency": "USD",
+          "gross_overdue": "1000.00",
+          "available_credit": "350.00",
+          "deducted_credit": "350.00",
+          "surplus_credit": "0.00",
+          "net_overdue": "650.00",
+          "invoice_keys": [
+            [
+              "T",
+              "A",
+              "2026",
+              "D1",
+              "1"
+            ],
+            [
+              "T",
+              "A",
+              "2026",
+              "D1",
+              "2"
+            ]
+          ],
+          "credit_keys": [
+            [
+              "T",
+              "A",
+              "2026",
+              "C1",
+              "1"
+            ],
+            [
+              "T",
+              "A",
+              "2026",
+              "C2",
+              "1"
+            ]
+          ]
+        },
+        {
+          "tenant": "T",
+          "company": "B",
+          "customer": "Red",
+          "currency": "USD",
+          "gross_overdue": "300.00",
+          "available_credit": "0",
+          "deducted_credit": "0",
+          "surplus_credit": "0",
+          "net_overdue": "300.00",
+          "invoice_keys": [
+            [
+              "T",
+              "B",
+              "2026",
+              "D1",
+              "1"
+            ]
+          ],
+          "credit_keys": []
+        }
+      ],
+      "totals_by_currency": [
+        {
+          "currency": "CAD",
+          "gross_overdue": "600.00",
+          "available_credit": "700.00",
+          "deducted_credit": "600.00",
+          "surplus_credit": "100.00",
+          "net_overdue": "0.00"
+        },
+        {
+          "currency": "USD",
+          "gross_overdue": "1800.00",
+          "available_credit": "350.00",
+          "deducted_credit": "350.00",
+          "surplus_credit": "0.00",
+          "net_overdue": "1450.00"
+        }
+      ],
+      "review_queue": [
+        {
+          "key": [
+            "T",
+            "A",
+            "2026",
+            "Q1",
+            "1"
+          ],
+          "reason": "unresolved_source_status"
+        }
+      ]
+    },
+    {
+      "as_of": "2026-02-28",
+      "category": "sundry",
+      "basis": "Resolved source rows only; unresolved rows remain in review",
+      "complete": false,
+      "accounts": [
+        {
+          "tenant": "T",
+          "company": "A",
+          "customer": "Blue",
+          "currency": "USD",
+          "gross_overdue": "500.00",
+          "available_credit": "0",
+          "deducted_credit": "0",
+          "surplus_credit": "0",
+          "net_overdue": "500.00",
+          "invoice_keys": [
+            [
+              "T",
+              "A",
+              "2026",
+              "D3",
+              "1"
+            ]
+          ],
+          "credit_keys": []
+        },
+        {
+          "tenant": "T",
+          "company": "A",
+          "customer": "Green",
+          "currency": "USD",
+          "gross_overdue": "777.00",
+          "available_credit": "0",
+          "deducted_credit": "0",
+          "surplus_credit": "0",
+          "net_overdue": "777.00",
+          "invoice_keys": [
+            [
+              "T",
+              "A",
+              "2026",
+              "F1",
+              "1"
+            ]
+          ],
+          "credit_keys": []
+        },
+        {
+          "tenant": "T",
+          "company": "A",
+          "customer": "Red",
+          "currency": "CAD",
+          "gross_overdue": "600.00",
+          "available_credit": "700.00",
+          "deducted_credit": "600.00",
+          "surplus_credit": "100.00",
+          "net_overdue": "0.00",
+          "invoice_keys": [
+            [
+              "T",
+              "A",
+              "2026",
+              "D2",
+              "1"
+            ]
+          ],
+          "credit_keys": [
+            [
+              "T",
+              "A",
+              "2026",
+              "C3",
+              "1"
+            ]
+          ]
+        },
+        {
+          "tenant": "T",
+          "company": "A",
+          "customer": "Red",
+          "currency": "USD",
+          "gross_overdue": "200.00",
+          "available_credit": "350.00",
+          "deducted_credit": "200.00",
+          "surplus_credit": "150.00",
+          "net_overdue": "0.00",
+          "invoice_keys": [
+            [
+              "T",
+              "A",
+              "2026",
+              "D1",
+              "2"
+            ]
+          ],
+          "credit_keys": [
+            [
+              "T",
+              "A",
+              "2026",
+              "C1",
+              "1"
+            ],
+            [
+              "T",
+              "A",
+              "2026",
+              "C2",
+              "1"
+            ]
+          ]
+        },
+        {
+          "tenant": "T",
+          "company": "B",
+          "customer": "Red",
+          "currency": "USD",
+          "gross_overdue": "300.00",
+          "available_credit": "0",
+          "deducted_credit": "0",
+          "surplus_credit": "0",
+          "net_overdue": "300.00",
+          "invoice_keys": [
+            [
+              "T",
+              "B",
+              "2026",
+              "D1",
+              "1"
+            ]
+          ],
+          "credit_keys": []
+        }
+      ],
+      "totals_by_currency": [
+        {
+          "currency": "CAD",
+          "gross_overdue": "600.00",
+          "available_credit": "700.00",
+          "deducted_credit": "600.00",
+          "surplus_credit": "100.00",
+          "net_overdue": "0.00"
+        },
+        {
+          "currency": "USD",
+          "gross_overdue": "1777.00",
+          "available_credit": "350.00",
+          "deducted_credit": "200.00",
+          "surplus_credit": "150.00",
+          "net_overdue": "1577.00"
+        }
+      ],
+      "review_queue": [
+        {
+          "key": [
+            "T",
+            "A",
+            "2026",
+            "Q1",
+            "1"
+          ],
+          "reason": "unresolved_source_status"
+        }
+      ]
+    }
+  ]
+}
