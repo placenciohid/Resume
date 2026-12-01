@@ -84,7 +84,8 @@ def solve(model, minimum_tonnes=None):
     if not result.success:
         raise RuntimeError('No usable solution: ' + result.message)
     plan = audit_plan(model, result.x)
-    if not plan['feasible'] or abs(plan['contribution_usd'] + result.fun) > TOL:
+    raw_contribution = sum(p['contribution_usd_per_tonne']*float(x) for p, x in zip(products, result.x))
+    if not plan['feasible'] or not math.isclose(raw_contribution, -result.fun, rel_tol=1e-9, abs_tol=TOL):
         raise RuntimeError('Independent feasibility or objective check failed')
     if any(x < lo-TOL for x, lo in zip(result.x, lower)):
         raise RuntimeError('Minimum-commitment check failed')

@@ -48,6 +48,12 @@ class ProductPlanning(unittest.TestCase):
             with self.assertRaises(ValueError): planning.solve(changed)
         with self.assertRaises(ValueError): planning.audit_plan(self.model, [2])
 
+    def test_display_rounding_does_not_reject_a_valid_fractional_plan(self):
+        self.model['resources'][0]['capacity'] = 1/3
+        result = planning.solve(self.model)
+        self.assertTrue(result['plan']['feasible'])
+        self.assertAlmostEqual(result['plan']['contribution_usd'], 70/3, places=6)
+
 
 if __name__ == '__main__':
     unittest.main()
