@@ -1,0 +1,70 @@
+{
+  "scope": "Fictional ingestion contract; no OCR, embeddings service or employer data",
+  "manifest": {
+    "input_pages": 8,
+    "index_ready_pages": [
+      {
+        "page_id": "6ad4d4aa1c5fef54cef6004d",
+        "document": "manual-a",
+        "revision": "1",
+        "page": 1,
+        "source": "fictional/manual-a.pdf",
+        "text": "Inspect the pump before restarting."
+      },
+      {
+        "page_id": "52fedc2a80d048c8cbf167c6",
+        "document": "manual-d",
+        "revision": "3",
+        "page": 1,
+        "source": "fictional/manual-d.pdf",
+        "text": "Inspect the pump before restarting."
+      }
+    ],
+    "quarantine": [
+      {
+        "input_row": 1,
+        "document": "manual-a",
+        "page": 2,
+        "reason": "invalid_embedding"
+      },
+      {
+        "input_row": 2,
+        "document": "manual-a",
+        "page": 3,
+        "reason": "extraction_failed"
+      },
+      {
+        "input_row": 3,
+        "document": "manual-b",
+        "page": 1,
+        "reason": "empty_text"
+      },
+      {
+        "input_row": 4,
+        "document": null,
+        "page": 1,
+        "reason": "missing_provenance"
+      },
+      {
+        "input_row": 5,
+        "document": "manual-a",
+        "page": 1,
+        "reason": "duplicate_page"
+      },
+      {
+        "input_row": 6,
+        "document": "manual-d",
+        "page": 1,
+        "reason": "superseded_revision"
+      }
+    ],
+    "reason_counts": {
+      "duplicate_page": 1,
+      "empty_text": 1,
+      "extraction_failed": 1,
+      "invalid_embedding": 1,
+      "missing_provenance": 1,
+      "superseded_revision": 1
+    }
+  }
+}

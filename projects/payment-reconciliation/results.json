@@ -1,0 +1,169 @@
+{
+  "scope": "Fictional payment evidence; ready for review is not bank settlement or cash recovered",
+  "payments": [
+    {
+      "payment": "P1",
+      "currency": "USD",
+      "amount": "300.00",
+      "review_state": "ready_for_review",
+      "source_clearing": "open_or_mixed",
+      "bank_evidence_present": true,
+      "advice_difference": "0.00",
+      "ocr_difference": "0.00",
+      "bank_difference": "0.00",
+      "lines": [
+        {
+          "line": "1",
+          "comparison": "matched",
+          "difference": "0.00",
+          "source_clearing": "open"
+        },
+        {
+          "line": "2",
+          "comparison": "matched",
+          "difference": "0.00",
+          "source_clearing": "open"
+        }
+      ],
+      "action": "none \u2014 review output only"
+    },
+    {
+      "payment": "P2",
+      "currency": "USD",
+      "amount": "300.00",
+      "review_state": "blocked",
+      "source_clearing": "open_or_mixed",
+      "bank_evidence_present": true,
+      "advice_difference": "0.00",
+      "ocr_difference": "0.00",
+      "bank_difference": "0.00",
+      "lines": [
+        {
+          "line": "1",
+          "comparison": "matched",
+          "difference": "0.00",
+          "source_clearing": "open"
+        },
+        {
+          "line": "2",
+          "comparison": "difference",
+          "difference": "-3.00",
+          "source_clearing": "open"
+        }
+      ],
+      "action": "none \u2014 review output only"
+    },
+    {
+      "payment": "P3",
+      "currency": "USD",
+      "amount": "300.00",
+      "review_state": "unknown",
+      "source_clearing": "unknown",
+      "bank_evidence_present": true,
+      "advice_difference": "0.00",
+      "ocr_difference": "0.00",
+      "bank_difference": "0.00",
+      "lines": [
+        {
+          "line": "1",
+          "comparison": "matched",
+          "difference": "0.00",
+          "source_clearing": "open"
+        },
+        {
+          "line": "2",
+          "comparison": "unknown",
+          "reason": "missing_or_ambiguous_source",
+          "source_clearing": "unknown"
+        }
+      ],
+      "action": "none \u2014 review output only"
+    },
+    {
+      "payment": "P4",
+      "currency": "USD",
+      "amount": "300.00",
+      "review_state": "blocked",
+      "source_clearing": "open_or_mixed",
+      "bank_evidence_present": true,
+      "advice_difference": "0.00",
+      "ocr_difference": "30.00",
+      "bank_difference": "0.00",
+      "lines": [
+        {
+          "line": "1",
+          "comparison": "matched",
+          "difference": "0.00",
+          "source_clearing": "open"
+        },
+        {
+          "line": "2",
+          "comparison": "matched",
+          "difference": "0.00",
+          "source_clearing": "open"
+        }
+      ],
+      "action": "none \u2014 review output only"
+    },
+    {
+      "payment": "P5",
+      "currency": "USD",
+      "amount": "300.00",
+      "review_state": "unknown",
+      "source_clearing": "unknown",
+      "bank_evidence_present": true,
+      "advice_difference": "0.00",
+      "ocr_difference": "0.00",
+      "bank_difference": "0.00",
+      "lines": [
+        {
+          "line": "1",
+          "comparison": "unknown",
+          "reason": "cancellation_status_unknown",
+          "source_clearing": "unknown"
+        },
+        {
+          "line": "2",
+          "comparison": "matched",
+          "difference": "0.00",
+          "source_clearing": "open"
+        }
+      ],
+      "action": "none \u2014 review output only"
+    },
+    {
+      "payment": "P6",
+      "currency": "USD",
+      "amount": "300.00",
+      "review_state": "ready_for_review",
+      "source_clearing": "cleared",
+      "bank_evidence_present": false,
+      "advice_difference": "0.00",
+      "ocr_difference": "0.00",
+      "bank_difference": null,
+      "lines": [
+        {
+          "line": "1",
+          "comparison": "matched",
+          "difference": "0.00",
+          "source_clearing": "cleared"
+        },
+        {
+          "line": "2",
+          "comparison": "matched",
+          "difference": "0.00",
+          "source_clearing": "cleared"
+        }
+      ],
+      "action": "none \u2014 review output only"
+    }
+  ],
+  "review_counts": {
+    "blocked": 2,
+    "ready_for_review": 2,
+    "unknown": 2
+  },
+  "ready_document_values_by_currency": {
+    "USD": "600.00"
+  }
+}

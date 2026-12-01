@@ -22,7 +22,11 @@ The [cash example](../projects/cash-forecasting/) uses 34 fictional invoices and
 
 ## Portable examples
 
-Nine `demo.py` scripts use generated data, fictional records, simulation, or explicitly identified exercise statistics. Their `results.json` snapshots are regenerated from the scripts. They demonstrate implementation behavior and calculation controls.
+Ten `demo.py` scripts use generated data, fictional records, simulation, or explicitly identified exercise statistics. Their `results.json` snapshots are regenerated from the scripts. They demonstrate implementation behavior and calculation controls.
+
+## Supplementary controls
+
+The receivables-position and page-ingestion scripts use fictional inputs and preserve resolved balances versus review exceptions, and accepted pages versus quarantine. The payment-review example separates document matching, source clearing and bank evidence. These are independent controls, not employer source implementations or new financial-benefit claims.
 
 ## Historical material
 
