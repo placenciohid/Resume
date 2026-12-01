@@ -94,12 +94,16 @@ class WholePaymentReview(unittest.TestCase):
     def test_duplicate_line_ids_and_nonfinite_amounts_are_rejected(self):
         row=deepcopy(payments.fixture()[0]);row['lines'].append(row['lines'][0])
         with self.assertRaises(ValueError):payments.evaluate(row)
+        row=deepcopy(payments.fixture()[0]);row['amount']='NaN'
+        with self.assertRaises(ValueError):payments.evaluate(row)
 
     def test_known_currency_conflict_is_blocked_not_merely_missing(self):
         row=deepcopy(payments.fixture()[0]);row['lines'][0]['source_candidates'][0]['currency']='CAD'
         self.assertEqual(payments.evaluate(row)['review_state'],'blocked')
-        row=deepcopy(payments.fixture()[0]);row['amount']='NaN'
-        with self.assertRaises(ValueError):payments.evaluate(row)
+
+    def test_same_reference_number_in_another_company_is_not_a_match(self):
+        row=deepcopy(payments.fixture()[0]);row['lines'][0]['source_candidates'][0]['source_key'][1]='B'
+        self.assertEqual(payments.evaluate(row)['review_state'],'unknown')
 
 
 if __name__=='__main__':unittest.main()

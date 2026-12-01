@@ -14,12 +14,26 @@
       "lines": [
         {
           "line": "1",
+          "source_key": [
+            "T",
+            "A",
+            "2026",
+            "P1-invoice-1",
+            "1"
+          ],
           "comparison": "matched",
           "difference": "0.00",
           "source_clearing": "open"
         },
         {
           "line": "2",
+          "source_key": [
+            "T",
+            "A",
+            "2026",
+            "P1-invoice-2",
+            "1"
+          ],
           "comparison": "matched",
           "difference": "0.00",
           "source_clearing": "open"
@@ -40,12 +54,26 @@
       "lines": [
         {
           "line": "1",
+          "source_key": [
+            "T",
+            "A",
+            "2026",
+            "P2-invoice-1",
+            "1"
+          ],
           "comparison": "matched",
           "difference": "0.00",
           "source_clearing": "open"
         },
         {
           "line": "2",
+          "source_key": [
+            "T",
+            "A",
+            "2026",
+            "P2-invoice-2",
+            "1"
+          ],
           "comparison": "difference",
           "difference": "-3.00",
           "source_clearing": "open"
@@ -66,6 +94,13 @@
       "lines": [
         {
           "line": "1",
+          "source_key": [
+            "T",
+            "A",
+            "2026",
+            "P3-invoice-1",
+            "1"
+          ],
           "comparison": "matched",
           "difference": "0.00",
           "source_clearing": "open"
@@ -92,12 +127,26 @@
       "lines": [
         {
           "line": "1",
+          "source_key": [
+            "T",
+            "A",
+            "2026",
+            "P4-invoice-1",
+            "1"
+          ],
           "comparison": "matched",
           "difference": "0.00",
           "source_clearing": "open"
         },
         {
           "line": "2",
+          "source_key": [
+            "T",
+            "A",
+            "2026",
+            "P4-invoice-2",
+            "1"
+          ],
           "comparison": "matched",
           "difference": "0.00",
           "source_clearing": "open"
@@ -124,6 +173,13 @@
         },
         {
           "line": "2",
+          "source_key": [
+            "T",
+            "A",
+            "2026",
+            "P5-invoice-2",
+            "1"
+          ],
           "comparison": "matched",
           "difference": "0.00",
           "source_clearing": "open"
@@ -144,12 +200,26 @@
       "lines": [
         {
           "line": "1",
+          "source_key": [
+            "T",
+            "A",
+            "2026",
+            "P6-invoice-1",
+            "1"
+          ],
           "comparison": "matched",
           "difference": "0.00",
           "source_clearing": "cleared"
         },
         {
           "line": "2",
+          "source_key": [
+            "T",
+            "A",
+            "2026",
+            "P6-invoice-2",
+            "1"
+          ],
           "comparison": "matched",
           "difference": "0.00",
           "source_clearing": "cleared"

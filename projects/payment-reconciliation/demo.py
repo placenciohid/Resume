@@ -17,6 +17,7 @@ def evaluate(payment, tolerance=Decimal('0.01')):
         matches=line['source_candidates']
         reason=None
         if len(matches)!=1: reason='missing_or_ambiguous_source'
+        elif matches[0]['source_key'] != line['reference_key']: reason='scoped_identity_mismatch'
         elif matches[0]['currency']!=payment['currency']: reason='currency_mismatch'
         elif matches[0]['cancelled'] is None: reason='cancellation_status_unknown'
         elif matches[0]['cancelled']: reason='cancelled_invoice'
@@ -26,7 +27,7 @@ def evaluate(payment, tolerance=Decimal('0.01')):
             continue
         source=matches[0]
         difference=Decimal(line['amount'])-Decimal(source['amount'])
-        lines.append({'line':line['id'],'comparison':'matched' if abs(difference)<=tolerance else 'difference',
+        lines.append({'line':line['id'],'source_key':source['source_key'],'comparison':'matched' if abs(difference)<=tolerance else 'difference',
                       'difference':str(difference),'source_clearing':source['clearing'] if source['clearing'] in {'open','cleared'} else 'unknown'})
     line_total=sum((Decimal(r['amount']) for r in payment['lines']),Decimal(0))
     advice_difference=Decimal(payment['amount'])-line_total
@@ -52,6 +53,9 @@ def fixture():
         return {'id':id,'amount':amount,'source_candidates':[{'amount':source_amount or amount,'currency':'USD',
                  'clearing':clearing,'cancelled':cancelled}]}
     def payment(id, lines,amount='300.00',ocr='300.00',bank='300.00'):
+        for row in lines:
+            row['reference_key']=['T','A','2026',id+'-invoice-'+row['id'],'1']
+            for source in row['source_candidates']:source['source_key']=list(row['reference_key'])
         return {'id':id,'currency':'USD','amount':amount,'ocr_amount':ocr,'bank_amount':bank,'lines':lines}
     return [payment('P1',[line('1','100.00'),line('2','200.00')]),
             payment('P2',[line('1','100.00'),line('2','200.00',source_amount='203.00')]),
