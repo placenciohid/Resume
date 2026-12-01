@@ -1,0 +1,354 @@
+{
+  "description": "Fictional ledger with varied payment delays, a new customer, late posting, future billing and an unpaid invoice. Designed to demonstrate evaluation controls, not to estimate real forecast performance.",
+  "issue_dates": [
+    "2026-01-04",
+    "2026-01-11",
+    "2026-01-18",
+    "2026-01-25",
+    "2026-02-01",
+    "2026-02-08"
+  ],
+  "observed_through": "2026-03-01",
+  "invoices": [
+    {
+      "id": "history-A-0",
+      "customer": "A",
+      "currency": "USD",
+      "amount": "800.00",
+      "issued_on": "2025-10-12",
+      "due_on": "2025-11-02",
+      "received_on": "2025-11-04",
+      "receipt_known_on": "2025-11-04"
+    },
+    {
+      "id": "history-A-1",
+      "customer": "A",
+      "currency": "USD",
+      "amount": "900.00",
+      "issued_on": "2025-10-19",
+      "due_on": "2025-11-09",
+      "received_on": "2025-11-11",
+      "receipt_known_on": "2025-11-11"
+    },
+    {
+      "id": "history-A-2",
+      "customer": "A",
+      "currency": "USD",
+      "amount": "1000.00",
+      "issued_on": "2025-10-26",
+      "due_on": "2025-11-16",
+      "received_on": "2025-11-18",
+      "receipt_known_on": "2025-11-18"
+    },
+    {
+      "id": "history-A-3",
+      "customer": "A",
+      "currency": "USD",
+      "amount": "1100.00",
+      "issued_on": "2025-11-02",
+      "due_on": "2025-11-23",
+      "received_on": "2025-11-25",
+      "receipt_known_on": "2025-11-25"
+    },
+    {
+      "id": "history-B-0",
+      "customer": "B",
+      "currency": "USD",
+      "amount": "800.00",
+      "issued_on": "2025-10-12",
+      "due_on": "2025-11-02",
+      "received_on": "2025-11-08",
+      "receipt_known_on": "2025-11-08"
+    },
+    {
+      "id": "history-B-1",
+      "customer": "B",
+      "currency": "USD",
+      "amount": "900.00",
+      "issued_on": "2025-10-19",
+      "due_on": "2025-11-09",
+      "received_on": "2025-11-15",
+      "receipt_known_on": "2025-11-15"
+    },
+    {
+      "id": "history-B-2",
+      "customer": "B",
+      "currency": "USD",
+      "amount": "1000.00",
+      "issued_on": "2025-10-26",
+      "due_on": "2025-11-16",
+      "received_on": "2025-11-22",
+      "receipt_known_on": "2025-11-22"
+    },
+    {
+      "id": "history-B-3",
+      "customer": "B",
+      "currency": "USD",
+      "amount": "1100.00",
+      "issued_on": "2025-11-02",
+      "due_on": "2025-11-23",
+      "received_on": "2025-11-29",
+      "receipt_known_on": "2025-11-29"
+    },
+    {
+      "id": "history-C-0",
+      "customer": "C",
+      "currency": "USD",
+      "amount": "800.00",
+      "issued_on": "2025-10-12",
+      "due_on": "2025-11-02",
+      "received_on": "2025-11-02",
+      "receipt_known_on": "2025-11-02"
+    },
+    {
+      "id": "history-C-1",
+      "customer": "C",
+      "currency": "USD",
+      "amount": "900.00",
+      "issued_on": "2025-10-19",
+      "due_on": "2025-11-09",
+      "received_on": "2025-11-09",
+      "receipt_known_on": "2025-11-09"
+    },
+    {
+      "id": "history-C-2",
+      "customer": "C",
+      "currency": "USD",
+      "amount": "1000.00",
+      "issued_on": "2025-10-26",
+      "due_on": "2025-11-16",
+      "received_on": "2025-11-16",
+      "receipt_known_on": "2025-11-16"
+    },
+    {
+      "id": "history-C-3",
+      "customer": "C",
+      "currency": "USD",
+      "amount": "1100.00",
+      "issued_on": "2025-11-02",
+      "due_on": "2025-11-23",
+      "received_on": "2025-11-23",
+      "receipt_known_on": "2025-11-23"
+    },
+    {
+      "id": "A-1",
+      "customer": "A",
+      "currency": "USD",
+      "amount": "1200.00",
+      "issued_on": "2025-12-17",
+      "due_on": "2026-01-07",
+      "received_on": "2026-01-09",
+      "receipt_known_on": "2026-01-09"
+    },
+    {
+      "id": "B-1",
+      "customer": "B",
+      "currency": "USD",
+      "amount": "1800.00",
+      "issued_on": "2025-12-13",
+      "due_on": "2026-01-03",
+      "received_on": "2026-01-09",
+      "receipt_known_on": "2026-01-09"
+    },
+    {
+      "id": "C-1",
+      "customer": "C",
+      "currency": "USD",
+      "amount": "900.00",
+      "issued_on": "2025-12-21",
+      "due_on": "2026-01-11",
+      "received_on": "2026-01-11",
+      "receipt_known_on": "2026-01-11"
+    },
+    {
+      "id": "A-2",
+      "customer": "A",
+      "currency": "USD",
+      "amount": "1350.00",
+      "issued_on": "2025-12-24",
+      "due_on": "2026-01-14",
+      "received_on": "2026-01-18",
+      "receipt_known_on": "2026-01-18"
+    },
+    {
+      "id": "B-2",
+      "customer": "B",
+      "currency": "USD",
+      "amount": "1900.00",
+      "issued_on": "2025-12-20",
+      "due_on": "2026-01-10",
+      "received_on": "2026-01-18",
+      "receipt_known_on": "2026-01-18"
+    },
+    {
+      "id": "C-2",
+      "customer": "C",
+      "currency": "USD",
+      "amount": "980.00",
+      "issued_on": "2025-12-28",
+      "due_on": "2026-01-18",
+      "received_on": "2026-01-19",
+      "receipt_known_on": "2026-01-19"
+    },
+    {
+      "id": "A-3",
+      "customer": "A",
+      "currency": "USD",
+      "amount": "1500.00",
+      "issued_on": "2025-12-31",
+      "due_on": "2026-01-21",
+      "received_on": "2026-01-21",
+      "receipt_known_on": "2026-01-21"
+    },
+    {
+      "id": "B-3",
+      "customer": "B",
+      "currency": "USD",
+      "amount": "2000.00",
+      "issued_on": "2025-12-27",
+      "due_on": "2026-01-17",
+      "received_on": "2026-01-21",
+      "receipt_known_on": "2026-01-21"
+    },
+    {
+      "id": "C-3",
+      "customer": "C",
+      "currency": "USD",
+      "amount": "1060.00",
+      "issued_on": "2026-01-04",
+      "due_on": "2026-01-25",
+      "received_on": "2026-01-25",
+      "receipt_known_on": "2026-01-25"
+    },
+    {
+      "id": "A-4",
+      "customer": "A",
+      "currency": "USD",
+      "amount": "1650.00",
+      "issued_on": "2026-01-07",
+      "due_on": "2026-01-28",
+      "received_on": "2026-02-03",
+      "receipt_known_on": "2026-02-03"
+    },
+    {
+      "id": "B-4",
+      "customer": "B",
+      "currency": "USD",
+      "amount": "2100.00",
+      "issued_on": "2026-01-03",
+      "due_on": "2026-01-24",
+      "received_on": "2026-02-03",
+      "receipt_known_on": "2026-02-03"
+    },
+    {
+      "id": "C-4",
+      "customer": "C",
+      "currency": "USD",
+      "amount": "1140.00",
+      "issued_on": "2026-01-11",
+      "due_on": "2026-02-01",
+      "received_on": "2026-02-03",
+      "receipt_known_on": "2026-02-03"
+    },
+    {
+      "id": "A-5",
+      "customer": "A",
+      "currency": "USD",
+      "amount": "1800.00",
+      "issued_on": "2026-01-14",
+      "due_on": "2026-02-04",
+      "received_on": "2026-02-07",
+      "receipt_known_on": "2026-02-07"
+    },
+    {
+      "id": "B-5",
+      "customer": "B",
+      "currency": "USD",
+      "amount": "2200.00",
+      "issued_on": "2026-01-10",
+      "due_on": "2026-01-31",
+      "received_on": "2026-02-05",
+      "receipt_known_on": "2026-02-05"
+    },
+    {
+      "id": "C-5",
+      "customer": "C",
+      "currency": "USD",
+      "amount": "1220.00",
+      "issued_on": "2026-01-18",
+      "due_on": "2026-02-08",
+      "received_on": "2026-02-08",
+      "receipt_known_on": "2026-02-08"
+    },
+    {
+      "id": "A-6",
+      "customer": "A",
+      "currency": "USD",
+      "amount": "1950.00",
+      "issued_on": "2026-01-21",
+      "due_on": "2026-02-11",
+      "received_on": "2026-02-12",
+      "receipt_known_on": "2026-02-12"
+    },
+    {
+      "id": "B-6",
+      "customer": "B",
+      "currency": "USD",
+      "amount": "2300.00",
+      "issued_on": "2026-01-17",
+      "due_on": "2026-02-07",
+      "received_on": "2026-02-14",
+      "receipt_known_on": "2026-02-14"
+    },
+    {
+      "id": "C-6",
+      "customer": "C",
+      "currency": "USD",
+      "amount": "1300.00",
+      "issued_on": "2026-01-25",
+      "due_on": "2026-02-15",
+      "received_on": "2026-02-16",
+      "receipt_known_on": "2026-02-16"
+    },
+    {
+      "id": "new-customer",
+      "customer": "NEW",
+      "currency": "USD",
+      "amount": "1250.00",
+      "issued_on": "2025-12-19",
+      "due_on": "2026-01-09",
+      "received_on": "2026-01-13",
+      "receipt_known_on": "2026-01-13"
+    },
+    {
+      "id": "late-posting",
+      "customer": "A",
+      "currency": "USD",
+      "amount": "650.00",
+      "issued_on": "2025-12-10",
+      "due_on": "2025-12-31",
+      "received_on": "2026-01-02",
+      "receipt_known_on": "2026-01-06"
+    },
+    {
+      "id": "future-billing",
+      "customer": "NEW",
+      "currency": "USD",
+      "amount": "1750.00",
+      "issued_on": "2026-01-05",
+      "due_on": "2026-01-22",
+      "received_on": "2026-01-25",
+      "receipt_known_on": "2026-01-25"
+    },
+    {
+      "id": "still-open",
+      "customer": "B",
+      "currency": "USD",
+      "amount": "500.00",
+      "issued_on": "2025-12-11",
+      "due_on": "2026-01-01",
+      "received_on": null,
+      "receipt_known_on": null
+    }
+  ]
+}

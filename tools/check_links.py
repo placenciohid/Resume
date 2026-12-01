@@ -23,5 +23,8 @@ for slug in ['forecasting','knowledge-search','commercial-reporting','event-pred
     current=json.loads(subprocess.check_output([sys.executable,str(path/'demo.py')],text=True))
     saved=json.loads((path/'results.json').read_text(encoding='utf-8'))
     if current != saved:errors.append(f'{slug}: result snapshot differs from executable output')
+cash=json.loads(subprocess.check_output([sys.executable,str(ROOT/'projects/cash-forecasting/demo.py')],text=True))
+if cash != json.loads((ROOT/'projects/cash-forecasting/results.json').read_text(encoding='utf-8')):
+    errors.append('cash-forecasting: saved forecast snapshot differs from executable output')
 if errors:sys.exit('\n'.join(errors))
-print('Repository-local article/image links resolve; all eight portable result snapshots match execution.')
+print('Repository-local article/image links resolve; all nine portable result snapshots match execution.')

@@ -1,0 +1,1474 @@
+{
+  "input_sha256": "6a85913f75d3666846c9c50997b3bcc58ac4530ce1c07885951b0b96a06c067d",
+  "results": {
+    "scope": "Fictional ledger with varied payment delays, a new customer, late posting, future billing and an unpaid invoice. Designed to demonstrate evaluation controls, not to estimate real forecast performance.",
+    "currency": "USD",
+    "ledger_records": 34,
+    "windows": [
+      {
+        "issue_on": "2026-01-04",
+        "window_start": "2026-01-05",
+        "window_end": "2026-01-11",
+        "observed_receipt_history_count": 12,
+        "open_invoice_count": 13,
+        "actual_known_invoice_receipts_usd": "3900.00",
+        "actual_receipt_invoice_ids": [
+          "A-1",
+          "B-1",
+          "C-1"
+        ],
+        "due_date_baseline_usd": "8200.00",
+        "delay_adjusted_usd": "6300.00",
+        "invoice_predictions": [
+          {
+            "id": "A-1",
+            "customer": "A",
+            "amount": "1200.00",
+            "currency": "USD",
+            "due_on": "2026-01-07",
+            "delay_days": 2,
+            "history_scope": "customer",
+            "history_ids": [
+              "history-A-0",
+              "history-A-1",
+              "history-A-2",
+              "history-A-3"
+            ],
+            "due_date_baseline_on": "2026-01-07",
+            "delay_adjusted_on": "2026-01-09",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "A-2",
+            "customer": "A",
+            "amount": "1350.00",
+            "currency": "USD",
+            "due_on": "2026-01-14",
+            "delay_days": 2,
+            "history_scope": "customer",
+            "history_ids": [
+              "history-A-0",
+              "history-A-1",
+              "history-A-2",
+              "history-A-3"
+            ],
+            "due_date_baseline_on": "2026-01-14",
+            "delay_adjusted_on": "2026-01-16",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "A-3",
+            "customer": "A",
+            "amount": "1500.00",
+            "currency": "USD",
+            "due_on": "2026-01-21",
+            "delay_days": 2,
+            "history_scope": "customer",
+            "history_ids": [
+              "history-A-0",
+              "history-A-1",
+              "history-A-2",
+              "history-A-3"
+            ],
+            "due_date_baseline_on": "2026-01-21",
+            "delay_adjusted_on": "2026-01-23",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "B-1",
+            "customer": "B",
+            "amount": "1800.00",
+            "currency": "USD",
+            "due_on": "2026-01-03",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-01-05",
+            "delay_adjusted_on": "2026-01-09",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "B-2",
+            "customer": "B",
+            "amount": "1900.00",
+            "currency": "USD",
+            "due_on": "2026-01-10",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-01-10",
+            "delay_adjusted_on": "2026-01-16",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "B-3",
+            "customer": "B",
+            "amount": "2000.00",
+            "currency": "USD",
+            "due_on": "2026-01-17",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-01-17",
+            "delay_adjusted_on": "2026-01-23",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "B-4",
+            "customer": "B",
+            "amount": "2100.00",
+            "currency": "USD",
+            "due_on": "2026-01-24",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-01-24",
+            "delay_adjusted_on": "2026-01-30",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "C-1",
+            "customer": "C",
+            "amount": "900.00",
+            "currency": "USD",
+            "due_on": "2026-01-11",
+            "delay_days": 0,
+            "history_scope": "customer",
+            "history_ids": [
+              "history-C-0",
+              "history-C-1",
+              "history-C-2",
+              "history-C-3"
+            ],
+            "due_date_baseline_on": "2026-01-11",
+            "delay_adjusted_on": "2026-01-11",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "C-2",
+            "customer": "C",
+            "amount": "980.00",
+            "currency": "USD",
+            "due_on": "2026-01-18",
+            "delay_days": 0,
+            "history_scope": "customer",
+            "history_ids": [
+              "history-C-0",
+              "history-C-1",
+              "history-C-2",
+              "history-C-3"
+            ],
+            "due_date_baseline_on": "2026-01-18",
+            "delay_adjusted_on": "2026-01-18",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "C-3",
+            "customer": "C",
+            "amount": "1060.00",
+            "currency": "USD",
+            "due_on": "2026-01-25",
+            "delay_days": 0,
+            "history_scope": "customer",
+            "history_ids": [
+              "history-C-0",
+              "history-C-1",
+              "history-C-2",
+              "history-C-3"
+            ],
+            "due_date_baseline_on": "2026-01-25",
+            "delay_adjusted_on": "2026-01-25",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "late-posting",
+            "customer": "A",
+            "amount": "650.00",
+            "currency": "USD",
+            "due_on": "2025-12-31",
+            "delay_days": 2,
+            "history_scope": "customer",
+            "history_ids": [
+              "history-A-0",
+              "history-A-1",
+              "history-A-2",
+              "history-A-3"
+            ],
+            "due_date_baseline_on": "2026-01-05",
+            "delay_adjusted_on": "2026-01-05",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "new-customer",
+            "customer": "NEW",
+            "amount": "1250.00",
+            "currency": "USD",
+            "due_on": "2026-01-09",
+            "delay_days": 2,
+            "history_scope": "portfolio",
+            "history_ids": [
+              "history-A-0",
+              "history-A-1",
+              "history-A-2",
+              "history-A-3",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3",
+              "history-C-0",
+              "history-C-1",
+              "history-C-2",
+              "history-C-3"
+            ],
+            "due_date_baseline_on": "2026-01-09",
+            "delay_adjusted_on": "2026-01-11",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "still-open",
+            "customer": "B",
+            "amount": "500.00",
+            "currency": "USD",
+            "due_on": "2026-01-01",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-01-05",
+            "delay_adjusted_on": "2026-01-07",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          }
+        ]
+      },
+      {
+        "issue_on": "2026-01-11",
+        "window_start": "2026-01-12",
+        "window_end": "2026-01-18",
+        "observed_receipt_history_count": 16,
+        "open_invoice_count": 13,
+        "actual_known_invoice_receipts_usd": "4500.00",
+        "actual_receipt_invoice_ids": [
+          "A-2",
+          "B-2",
+          "new-customer"
+        ],
+        "due_date_baseline_usd": "7980.00",
+        "delay_adjusted_usd": "5980.00",
+        "invoice_predictions": [
+          {
+            "id": "A-2",
+            "customer": "A",
+            "amount": "1350.00",
+            "currency": "USD",
+            "due_on": "2026-01-14",
+            "delay_days": 2,
+            "history_scope": "customer",
+            "history_ids": [
+              "A-1",
+              "history-A-0",
+              "history-A-1",
+              "history-A-2",
+              "history-A-3",
+              "late-posting"
+            ],
+            "due_date_baseline_on": "2026-01-14",
+            "delay_adjusted_on": "2026-01-16",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "A-3",
+            "customer": "A",
+            "amount": "1500.00",
+            "currency": "USD",
+            "due_on": "2026-01-21",
+            "delay_days": 2,
+            "history_scope": "customer",
+            "history_ids": [
+              "A-1",
+              "history-A-0",
+              "history-A-1",
+              "history-A-2",
+              "history-A-3",
+              "late-posting"
+            ],
+            "due_date_baseline_on": "2026-01-21",
+            "delay_adjusted_on": "2026-01-23",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "A-4",
+            "customer": "A",
+            "amount": "1650.00",
+            "currency": "USD",
+            "due_on": "2026-01-28",
+            "delay_days": 2,
+            "history_scope": "customer",
+            "history_ids": [
+              "A-1",
+              "history-A-0",
+              "history-A-1",
+              "history-A-2",
+              "history-A-3",
+              "late-posting"
+            ],
+            "due_date_baseline_on": "2026-01-28",
+            "delay_adjusted_on": "2026-01-30",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "B-2",
+            "customer": "B",
+            "amount": "1900.00",
+            "currency": "USD",
+            "due_on": "2026-01-10",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "B-1",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-01-12",
+            "delay_adjusted_on": "2026-01-16",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "B-3",
+            "customer": "B",
+            "amount": "2000.00",
+            "currency": "USD",
+            "due_on": "2026-01-17",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "B-1",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-01-17",
+            "delay_adjusted_on": "2026-01-23",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "B-4",
+            "customer": "B",
+            "amount": "2100.00",
+            "currency": "USD",
+            "due_on": "2026-01-24",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "B-1",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-01-24",
+            "delay_adjusted_on": "2026-01-30",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "B-5",
+            "customer": "B",
+            "amount": "2200.00",
+            "currency": "USD",
+            "due_on": "2026-01-31",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "B-1",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-01-31",
+            "delay_adjusted_on": "2026-02-06",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "C-2",
+            "customer": "C",
+            "amount": "980.00",
+            "currency": "USD",
+            "due_on": "2026-01-18",
+            "delay_days": 0,
+            "history_scope": "customer",
+            "history_ids": [
+              "C-1",
+              "history-C-0",
+              "history-C-1",
+              "history-C-2",
+              "history-C-3"
+            ],
+            "due_date_baseline_on": "2026-01-18",
+            "delay_adjusted_on": "2026-01-18",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "C-3",
+            "customer": "C",
+            "amount": "1060.00",
+            "currency": "USD",
+            "due_on": "2026-01-25",
+            "delay_days": 0,
+            "history_scope": "customer",
+            "history_ids": [
+              "C-1",
+              "history-C-0",
+              "history-C-1",
+              "history-C-2",
+              "history-C-3"
+            ],
+            "due_date_baseline_on": "2026-01-25",
+            "delay_adjusted_on": "2026-01-25",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "C-4",
+            "customer": "C",
+            "amount": "1140.00",
+            "currency": "USD",
+            "due_on": "2026-02-01",
+            "delay_days": 0,
+            "history_scope": "customer",
+            "history_ids": [
+              "C-1",
+              "history-C-0",
+              "history-C-1",
+              "history-C-2",
+              "history-C-3"
+            ],
+            "due_date_baseline_on": "2026-02-01",
+            "delay_adjusted_on": "2026-02-01",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "future-billing",
+            "customer": "NEW",
+            "amount": "1750.00",
+            "currency": "USD",
+            "due_on": "2026-01-22",
+            "delay_days": 2,
+            "history_scope": "portfolio",
+            "history_ids": [
+              "A-1",
+              "B-1",
+              "C-1",
+              "history-A-0",
+              "history-A-1",
+              "history-A-2",
+              "history-A-3",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3",
+              "history-C-0",
+              "history-C-1",
+              "history-C-2",
+              "history-C-3",
+              "late-posting"
+            ],
+            "due_date_baseline_on": "2026-01-22",
+            "delay_adjusted_on": "2026-01-24",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "new-customer",
+            "customer": "NEW",
+            "amount": "1250.00",
+            "currency": "USD",
+            "due_on": "2026-01-09",
+            "delay_days": 2,
+            "history_scope": "portfolio",
+            "history_ids": [
+              "A-1",
+              "B-1",
+              "C-1",
+              "history-A-0",
+              "history-A-1",
+              "history-A-2",
+              "history-A-3",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3",
+              "history-C-0",
+              "history-C-1",
+              "history-C-2",
+              "history-C-3",
+              "late-posting"
+            ],
+            "due_date_baseline_on": "2026-01-12",
+            "delay_adjusted_on": "2026-01-12",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "still-open",
+            "customer": "B",
+            "amount": "500.00",
+            "currency": "USD",
+            "due_on": "2026-01-01",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "B-1",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-01-12",
+            "delay_adjusted_on": "2026-01-12",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          }
+        ]
+      },
+      {
+        "issue_on": "2026-01-18",
+        "window_start": "2026-01-19",
+        "window_end": "2026-01-25",
+        "observed_receipt_history_count": 19,
+        "open_invoice_count": 13,
+        "actual_known_invoice_receipts_usd": "7290.00",
+        "actual_receipt_invoice_ids": [
+          "A-3",
+          "B-3",
+          "C-2",
+          "C-3",
+          "future-billing"
+        ],
+        "due_date_baseline_usd": "9890.00",
+        "delay_adjusted_usd": "6040.00",
+        "invoice_predictions": [
+          {
+            "id": "A-3",
+            "customer": "A",
+            "amount": "1500.00",
+            "currency": "USD",
+            "due_on": "2026-01-21",
+            "delay_days": 2,
+            "history_scope": "customer",
+            "history_ids": [
+              "A-1",
+              "A-2",
+              "history-A-0",
+              "history-A-1",
+              "history-A-2",
+              "history-A-3",
+              "late-posting"
+            ],
+            "due_date_baseline_on": "2026-01-21",
+            "delay_adjusted_on": "2026-01-23",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "A-4",
+            "customer": "A",
+            "amount": "1650.00",
+            "currency": "USD",
+            "due_on": "2026-01-28",
+            "delay_days": 2,
+            "history_scope": "customer",
+            "history_ids": [
+              "A-1",
+              "A-2",
+              "history-A-0",
+              "history-A-1",
+              "history-A-2",
+              "history-A-3",
+              "late-posting"
+            ],
+            "due_date_baseline_on": "2026-01-28",
+            "delay_adjusted_on": "2026-01-30",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "A-5",
+            "customer": "A",
+            "amount": "1800.00",
+            "currency": "USD",
+            "due_on": "2026-02-04",
+            "delay_days": 2,
+            "history_scope": "customer",
+            "history_ids": [
+              "A-1",
+              "A-2",
+              "history-A-0",
+              "history-A-1",
+              "history-A-2",
+              "history-A-3",
+              "late-posting"
+            ],
+            "due_date_baseline_on": "2026-02-04",
+            "delay_adjusted_on": "2026-02-06",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "B-3",
+            "customer": "B",
+            "amount": "2000.00",
+            "currency": "USD",
+            "due_on": "2026-01-17",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "B-1",
+              "B-2",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-01-19",
+            "delay_adjusted_on": "2026-01-23",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "B-4",
+            "customer": "B",
+            "amount": "2100.00",
+            "currency": "USD",
+            "due_on": "2026-01-24",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "B-1",
+              "B-2",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-01-24",
+            "delay_adjusted_on": "2026-01-30",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "B-5",
+            "customer": "B",
+            "amount": "2200.00",
+            "currency": "USD",
+            "due_on": "2026-01-31",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "B-1",
+              "B-2",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-01-31",
+            "delay_adjusted_on": "2026-02-06",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "B-6",
+            "customer": "B",
+            "amount": "2300.00",
+            "currency": "USD",
+            "due_on": "2026-02-07",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "B-1",
+              "B-2",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-02-07",
+            "delay_adjusted_on": "2026-02-13",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "C-2",
+            "customer": "C",
+            "amount": "980.00",
+            "currency": "USD",
+            "due_on": "2026-01-18",
+            "delay_days": 0,
+            "history_scope": "customer",
+            "history_ids": [
+              "C-1",
+              "history-C-0",
+              "history-C-1",
+              "history-C-2",
+              "history-C-3"
+            ],
+            "due_date_baseline_on": "2026-01-19",
+            "delay_adjusted_on": "2026-01-19",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "C-3",
+            "customer": "C",
+            "amount": "1060.00",
+            "currency": "USD",
+            "due_on": "2026-01-25",
+            "delay_days": 0,
+            "history_scope": "customer",
+            "history_ids": [
+              "C-1",
+              "history-C-0",
+              "history-C-1",
+              "history-C-2",
+              "history-C-3"
+            ],
+            "due_date_baseline_on": "2026-01-25",
+            "delay_adjusted_on": "2026-01-25",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "C-4",
+            "customer": "C",
+            "amount": "1140.00",
+            "currency": "USD",
+            "due_on": "2026-02-01",
+            "delay_days": 0,
+            "history_scope": "customer",
+            "history_ids": [
+              "C-1",
+              "history-C-0",
+              "history-C-1",
+              "history-C-2",
+              "history-C-3"
+            ],
+            "due_date_baseline_on": "2026-02-01",
+            "delay_adjusted_on": "2026-02-01",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "C-5",
+            "customer": "C",
+            "amount": "1220.00",
+            "currency": "USD",
+            "due_on": "2026-02-08",
+            "delay_days": 0,
+            "history_scope": "customer",
+            "history_ids": [
+              "C-1",
+              "history-C-0",
+              "history-C-1",
+              "history-C-2",
+              "history-C-3"
+            ],
+            "due_date_baseline_on": "2026-02-08",
+            "delay_adjusted_on": "2026-02-08",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "future-billing",
+            "customer": "NEW",
+            "amount": "1750.00",
+            "currency": "USD",
+            "due_on": "2026-01-22",
+            "delay_days": 4,
+            "history_scope": "customer",
+            "history_ids": [
+              "new-customer"
+            ],
+            "due_date_baseline_on": "2026-01-22",
+            "delay_adjusted_on": "2026-01-26",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "still-open",
+            "customer": "B",
+            "amount": "500.00",
+            "currency": "USD",
+            "due_on": "2026-01-01",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "B-1",
+              "B-2",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-01-19",
+            "delay_adjusted_on": "2026-01-19",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          }
+        ]
+      },
+      {
+        "issue_on": "2026-01-25",
+        "window_start": "2026-01-26",
+        "window_end": "2026-02-01",
+        "observed_receipt_history_count": 24,
+        "open_invoice_count": 10,
+        "actual_known_invoice_receipts_usd": "0.00",
+        "actual_receipt_invoice_ids": [],
+        "due_date_baseline_usd": "7590.00",
+        "delay_adjusted_usd": "5390.00",
+        "invoice_predictions": [
+          {
+            "id": "A-4",
+            "customer": "A",
+            "amount": "1650.00",
+            "currency": "USD",
+            "due_on": "2026-01-28",
+            "delay_days": 2,
+            "history_scope": "customer",
+            "history_ids": [
+              "A-1",
+              "A-2",
+              "A-3",
+              "history-A-0",
+              "history-A-1",
+              "history-A-2",
+              "history-A-3",
+              "late-posting"
+            ],
+            "due_date_baseline_on": "2026-01-28",
+            "delay_adjusted_on": "2026-01-30",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "A-5",
+            "customer": "A",
+            "amount": "1800.00",
+            "currency": "USD",
+            "due_on": "2026-02-04",
+            "delay_days": 2,
+            "history_scope": "customer",
+            "history_ids": [
+              "A-1",
+              "A-2",
+              "A-3",
+              "history-A-0",
+              "history-A-1",
+              "history-A-2",
+              "history-A-3",
+              "late-posting"
+            ],
+            "due_date_baseline_on": "2026-02-04",
+            "delay_adjusted_on": "2026-02-06",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "A-6",
+            "customer": "A",
+            "amount": "1950.00",
+            "currency": "USD",
+            "due_on": "2026-02-11",
+            "delay_days": 2,
+            "history_scope": "customer",
+            "history_ids": [
+              "A-1",
+              "A-2",
+              "A-3",
+              "history-A-0",
+              "history-A-1",
+              "history-A-2",
+              "history-A-3",
+              "late-posting"
+            ],
+            "due_date_baseline_on": "2026-02-11",
+            "delay_adjusted_on": "2026-02-13",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "B-4",
+            "customer": "B",
+            "amount": "2100.00",
+            "currency": "USD",
+            "due_on": "2026-01-24",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "B-1",
+              "B-2",
+              "B-3",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-01-26",
+            "delay_adjusted_on": "2026-01-30",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "B-5",
+            "customer": "B",
+            "amount": "2200.00",
+            "currency": "USD",
+            "due_on": "2026-01-31",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "B-1",
+              "B-2",
+              "B-3",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-01-31",
+            "delay_adjusted_on": "2026-02-06",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "B-6",
+            "customer": "B",
+            "amount": "2300.00",
+            "currency": "USD",
+            "due_on": "2026-02-07",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "B-1",
+              "B-2",
+              "B-3",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-02-07",
+            "delay_adjusted_on": "2026-02-13",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "C-4",
+            "customer": "C",
+            "amount": "1140.00",
+            "currency": "USD",
+            "due_on": "2026-02-01",
+            "delay_days": 0,
+            "history_scope": "customer",
+            "history_ids": [
+              "C-1",
+              "C-2",
+              "C-3",
+              "history-C-0",
+              "history-C-1",
+              "history-C-2",
+              "history-C-3"
+            ],
+            "due_date_baseline_on": "2026-02-01",
+            "delay_adjusted_on": "2026-02-01",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "C-5",
+            "customer": "C",
+            "amount": "1220.00",
+            "currency": "USD",
+            "due_on": "2026-02-08",
+            "delay_days": 0,
+            "history_scope": "customer",
+            "history_ids": [
+              "C-1",
+              "C-2",
+              "C-3",
+              "history-C-0",
+              "history-C-1",
+              "history-C-2",
+              "history-C-3"
+            ],
+            "due_date_baseline_on": "2026-02-08",
+            "delay_adjusted_on": "2026-02-08",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "C-6",
+            "customer": "C",
+            "amount": "1300.00",
+            "currency": "USD",
+            "due_on": "2026-02-15",
+            "delay_days": 0,
+            "history_scope": "customer",
+            "history_ids": [
+              "C-1",
+              "C-2",
+              "C-3",
+              "history-C-0",
+              "history-C-1",
+              "history-C-2",
+              "history-C-3"
+            ],
+            "due_date_baseline_on": "2026-02-15",
+            "delay_adjusted_on": "2026-02-15",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "still-open",
+            "customer": "B",
+            "amount": "500.00",
+            "currency": "USD",
+            "due_on": "2026-01-01",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "B-1",
+              "B-2",
+              "B-3",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-01-26",
+            "delay_adjusted_on": "2026-01-26",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          }
+        ]
+      },
+      {
+        "issue_on": "2026-02-01",
+        "window_start": "2026-02-02",
+        "window_end": "2026-02-08",
+        "observed_receipt_history_count": 24,
+        "open_invoice_count": 10,
+        "actual_known_invoice_receipts_usd": "10110.00",
+        "actual_receipt_invoice_ids": [
+          "A-4",
+          "A-5",
+          "B-4",
+          "B-5",
+          "C-4",
+          "C-5"
+        ],
+        "due_date_baseline_usd": "12910.00",
+        "delay_adjusted_usd": "10610.00",
+        "invoice_predictions": [
+          {
+            "id": "A-4",
+            "customer": "A",
+            "amount": "1650.00",
+            "currency": "USD",
+            "due_on": "2026-01-28",
+            "delay_days": 2,
+            "history_scope": "customer",
+            "history_ids": [
+              "A-1",
+              "A-2",
+              "A-3",
+              "history-A-0",
+              "history-A-1",
+              "history-A-2",
+              "history-A-3",
+              "late-posting"
+            ],
+            "due_date_baseline_on": "2026-02-02",
+            "delay_adjusted_on": "2026-02-02",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "A-5",
+            "customer": "A",
+            "amount": "1800.00",
+            "currency": "USD",
+            "due_on": "2026-02-04",
+            "delay_days": 2,
+            "history_scope": "customer",
+            "history_ids": [
+              "A-1",
+              "A-2",
+              "A-3",
+              "history-A-0",
+              "history-A-1",
+              "history-A-2",
+              "history-A-3",
+              "late-posting"
+            ],
+            "due_date_baseline_on": "2026-02-04",
+            "delay_adjusted_on": "2026-02-06",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "A-6",
+            "customer": "A",
+            "amount": "1950.00",
+            "currency": "USD",
+            "due_on": "2026-02-11",
+            "delay_days": 2,
+            "history_scope": "customer",
+            "history_ids": [
+              "A-1",
+              "A-2",
+              "A-3",
+              "history-A-0",
+              "history-A-1",
+              "history-A-2",
+              "history-A-3",
+              "late-posting"
+            ],
+            "due_date_baseline_on": "2026-02-11",
+            "delay_adjusted_on": "2026-02-13",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "B-4",
+            "customer": "B",
+            "amount": "2100.00",
+            "currency": "USD",
+            "due_on": "2026-01-24",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "B-1",
+              "B-2",
+              "B-3",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-02-02",
+            "delay_adjusted_on": "2026-02-02",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "B-5",
+            "customer": "B",
+            "amount": "2200.00",
+            "currency": "USD",
+            "due_on": "2026-01-31",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "B-1",
+              "B-2",
+              "B-3",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-02-02",
+            "delay_adjusted_on": "2026-02-06",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "B-6",
+            "customer": "B",
+            "amount": "2300.00",
+            "currency": "USD",
+            "due_on": "2026-02-07",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "B-1",
+              "B-2",
+              "B-3",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-02-07",
+            "delay_adjusted_on": "2026-02-13",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "C-4",
+            "customer": "C",
+            "amount": "1140.00",
+            "currency": "USD",
+            "due_on": "2026-02-01",
+            "delay_days": 0,
+            "history_scope": "customer",
+            "history_ids": [
+              "C-1",
+              "C-2",
+              "C-3",
+              "history-C-0",
+              "history-C-1",
+              "history-C-2",
+              "history-C-3"
+            ],
+            "due_date_baseline_on": "2026-02-02",
+            "delay_adjusted_on": "2026-02-02",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "C-5",
+            "customer": "C",
+            "amount": "1220.00",
+            "currency": "USD",
+            "due_on": "2026-02-08",
+            "delay_days": 0,
+            "history_scope": "customer",
+            "history_ids": [
+              "C-1",
+              "C-2",
+              "C-3",
+              "history-C-0",
+              "history-C-1",
+              "history-C-2",
+              "history-C-3"
+            ],
+            "due_date_baseline_on": "2026-02-08",
+            "delay_adjusted_on": "2026-02-08",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "C-6",
+            "customer": "C",
+            "amount": "1300.00",
+            "currency": "USD",
+            "due_on": "2026-02-15",
+            "delay_days": 0,
+            "history_scope": "customer",
+            "history_ids": [
+              "C-1",
+              "C-2",
+              "C-3",
+              "history-C-0",
+              "history-C-1",
+              "history-C-2",
+              "history-C-3"
+            ],
+            "due_date_baseline_on": "2026-02-15",
+            "delay_adjusted_on": "2026-02-15",
+            "due_date_in_window": false,
+            "delay_adjusted_in_window": false
+          },
+          {
+            "id": "still-open",
+            "customer": "B",
+            "amount": "500.00",
+            "currency": "USD",
+            "due_on": "2026-01-01",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "B-1",
+              "B-2",
+              "B-3",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-02-02",
+            "delay_adjusted_on": "2026-02-02",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          }
+        ]
+      },
+      {
+        "issue_on": "2026-02-08",
+        "window_start": "2026-02-09",
+        "window_end": "2026-02-15",
+        "observed_receipt_history_count": 30,
+        "open_invoice_count": 4,
+        "actual_known_invoice_receipts_usd": "4250.00",
+        "actual_receipt_invoice_ids": [
+          "A-6",
+          "B-6"
+        ],
+        "due_date_baseline_usd": "6050.00",
+        "delay_adjusted_usd": "6050.00",
+        "invoice_predictions": [
+          {
+            "id": "A-6",
+            "customer": "A",
+            "amount": "1950.00",
+            "currency": "USD",
+            "due_on": "2026-02-11",
+            "delay_days": 2,
+            "history_scope": "customer",
+            "history_ids": [
+              "A-1",
+              "A-2",
+              "A-3",
+              "A-4",
+              "A-5",
+              "history-A-0",
+              "history-A-1",
+              "history-A-2",
+              "history-A-3",
+              "late-posting"
+            ],
+            "due_date_baseline_on": "2026-02-11",
+            "delay_adjusted_on": "2026-02-13",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "B-6",
+            "customer": "B",
+            "amount": "2300.00",
+            "currency": "USD",
+            "due_on": "2026-02-07",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "B-1",
+              "B-2",
+              "B-3",
+              "B-4",
+              "B-5",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-02-09",
+            "delay_adjusted_on": "2026-02-13",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "C-6",
+            "customer": "C",
+            "amount": "1300.00",
+            "currency": "USD",
+            "due_on": "2026-02-15",
+            "delay_days": 0,
+            "history_scope": "customer",
+            "history_ids": [
+              "C-1",
+              "C-2",
+              "C-3",
+              "C-4",
+              "C-5",
+              "history-C-0",
+              "history-C-1",
+              "history-C-2",
+              "history-C-3"
+            ],
+            "due_date_baseline_on": "2026-02-15",
+            "delay_adjusted_on": "2026-02-15",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          },
+          {
+            "id": "still-open",
+            "customer": "B",
+            "amount": "500.00",
+            "currency": "USD",
+            "due_on": "2026-01-01",
+            "delay_days": 6,
+            "history_scope": "customer",
+            "history_ids": [
+              "B-1",
+              "B-2",
+              "B-3",
+              "B-4",
+              "B-5",
+              "history-B-0",
+              "history-B-1",
+              "history-B-2",
+              "history-B-3"
+            ],
+            "due_date_baseline_on": "2026-02-09",
+            "delay_adjusted_on": "2026-02-09",
+            "due_date_in_window": true,
+            "delay_adjusted_in_window": true
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "due_date_baseline": {
+        "weekly_mae_usd": "3761.67",
+        "mean_bias_usd": "3761.67",
+        "bias_definition": "forecast minus actual; positive means over-forecast"
+      },
+      "delay_adjusted": {
+        "weekly_mae_usd": "2136.67",
+        "mean_bias_usd": "1720.00",
+        "bias_definition": "forecast minus actual; positive means over-forecast"
+      }
+    }
+  }
+}
