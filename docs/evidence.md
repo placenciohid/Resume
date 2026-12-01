@@ -12,6 +12,10 @@ Four `analyze.py` scripts were run for the portfolio update on **25 November 202
 
 These results describe the stated holdouts and preprocessing. They are not production KPIs or competition leaderboard scores. Model selection for the wine network occurs within grouped training folds. Review duplicates, repeated wine chemistry, and passenger travel groups remain within a single train/test partition.
 
+## Product-planning companion
+
+The [planning example](../projects/planning-optimization/) uses explicitly fictional inputs and SciPy/HiGHS. Its saved results include the input hash and package versions. It compares feasible plans under identical constraints, checks over-commitment and re-solves capacity changes. It does not reproduce the professional savings or exposure findings.
+
 ## Portable examples
 
 Eight `demo.py` scripts use generated data, fictional records, simulation, or explicitly identified exercise statistics. Their `results.json` snapshots are regenerated from the scripts. They demonstrate implementation behavior and calculation controls.

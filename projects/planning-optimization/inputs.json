@@ -1,0 +1,13 @@
+{
+  "description": "Fictional single-period product plan. Currency and operating values are invented teaching inputs, not Rio Tinto data.",
+  "products": [
+    {"id": "grade_a", "contribution_usd_per_tonne": 70, "max_demand_tonnes": 6},
+    {"id": "grade_b", "contribution_usd_per_tonne": 50, "max_demand_tonnes": 8}
+  ],
+  "resources": [
+    {"id": "throughput_tonnes", "coefficients": [1, 1], "capacity": 10},
+    {"id": "processing_hours", "coefficients": [2, 1], "capacity": 14}
+  ],
+  "baseline_tonnes": [2, 8],
+  "proposed_commitments_tonnes": [6, 6]
+}
