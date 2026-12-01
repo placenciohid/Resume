@@ -25,7 +25,9 @@ Developed a **365-day production forecast with 21% lower error** against the pri
 
 Rebuilt a legacy Excel planning model as a Python linear program, identifying **$746K in confirmed savings** and a separate **$7.3M over-commitment diagnostic**.
 
-**[Read the planning case →](projects/planning-optimization/)**
+The dedicated public companion models a fictional two-grade product mix, audits capacity use, rejects infeasible commitments and checks the value of extra processing hours.
+
+**[Case study, runnable model & results →](projects/planning-optimization/)**
 
 ### AI search for technical knowledge
 
@@ -79,6 +81,7 @@ For the retrieval benchmark and four maintained real-data analyses, use Python 3
 ```bash
 python -m pip install -r requirements-analysis.txt
 python projects/knowledge-search/evaluate.py
+python projects/planning-optimization/demo.py
 python projects/play-store-reviews/analyze.py
 python projects/wine-clustering/analyze.py
 python projects/wine-neural-networks/analyze.py

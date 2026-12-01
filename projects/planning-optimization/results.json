@@ -1,0 +1,178 @@
+{
+  "input_sha256": "b665521d4784cd7b0a5203d2bd1c1996b52a983eb062d102c8eb87da4f2f7ba7",
+  "environment": {
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "results": {
+    "scope": "Fictional single-period product plan. Currency and operating values are invented teaching inputs, not Rio Tinto data.",
+    "baseline": {
+      "feasible": true,
+      "tonnes": {
+        "grade_a": 2.0,
+        "grade_b": 8.0
+      },
+      "contribution_usd": 540.0,
+      "resources": [
+        {
+          "resource": "throughput_tonnes",
+          "used": 10.0,
+          "capacity": 10,
+          "slack": 0.0,
+          "binding": true
+        },
+        {
+          "resource": "processing_hours",
+          "used": 12.0,
+          "capacity": 14,
+          "slack": 2.0,
+          "binding": false
+        }
+      ],
+      "violations": []
+    },
+    "optimized": {
+      "status": "optimal",
+      "plan": {
+        "feasible": true,
+        "tonnes": {
+          "grade_a": 4.0,
+          "grade_b": 6.0
+        },
+        "contribution_usd": 580.0,
+        "resources": [
+          {
+            "resource": "throughput_tonnes",
+            "used": 10.0,
+            "capacity": 10,
+            "slack": 0.0,
+            "binding": true
+          },
+          {
+            "resource": "processing_hours",
+            "used": 14.0,
+            "capacity": 14,
+            "slack": 0.0,
+            "binding": true
+          }
+        ],
+        "violations": []
+      },
+      "capacity_marginals_usd": {
+        "throughput_tonnes": 30.0,
+        "processing_hours": 20.0
+      }
+    },
+    "improvement_over_baseline_usd": 40.0,
+    "capacity_sensitivity": [
+      {
+        "added_processing_hours": 1,
+        "contribution_change_usd": 20.0,
+        "solution": {
+          "status": "optimal",
+          "plan": {
+            "feasible": true,
+            "tonnes": {
+              "grade_a": 5.0,
+              "grade_b": 5.0
+            },
+            "contribution_usd": 600.0,
+            "resources": [
+              {
+                "resource": "throughput_tonnes",
+                "used": 10.0,
+                "capacity": 10,
+                "slack": 0.0,
+                "binding": true
+              },
+              {
+                "resource": "processing_hours",
+                "used": 15.0,
+                "capacity": 15,
+                "slack": 0.0,
+                "binding": true
+              }
+            ],
+            "violations": []
+          },
+          "capacity_marginals_usd": {
+            "throughput_tonnes": 30.0,
+            "processing_hours": 20.0
+          }
+        }
+      },
+      {
+        "added_processing_hours": 3,
+        "contribution_change_usd": 40.0,
+        "solution": {
+          "status": "optimal",
+          "plan": {
+            "feasible": true,
+            "tonnes": {
+              "grade_a": 6.0,
+              "grade_b": 4.0
+            },
+            "contribution_usd": 620.0,
+            "resources": [
+              {
+                "resource": "throughput_tonnes",
+                "used": 10.0,
+                "capacity": 10,
+                "slack": 0.0,
+                "binding": true
+              },
+              {
+                "resource": "processing_hours",
+                "used": 16.0,
+                "capacity": 17,
+                "slack": 1.0,
+                "binding": false
+              }
+            ],
+            "violations": []
+          },
+          "capacity_marginals_usd": {
+            "throughput_tonnes": 50.0,
+            "processing_hours": 0.0
+          }
+        }
+      }
+    ],
+    "commitment_check": {
+      "proposed_plan_audit": {
+        "feasible": false,
+        "tonnes": {
+          "grade_a": 6.0,
+          "grade_b": 6.0
+        },
+        "contribution_usd": 720.0,
+        "resources": [
+          {
+            "resource": "throughput_tonnes",
+            "used": 12.0,
+            "capacity": 10,
+            "slack": -2.0,
+            "binding": false
+          },
+          {
+            "resource": "processing_hours",
+            "used": 18.0,
+            "capacity": 14,
+            "slack": -4.0,
+            "binding": false
+          }
+        ],
+        "violations": [
+          "throughput_tonnes: capacity exceeded by 2.0",
+          "processing_hours: capacity exceeded by 4.0"
+        ]
+      },
+      "solve_with_minimum_commitments": {
+        "status": "infeasible",
+        "plan": null,
+        "capacity_marginals_usd": null
+      }
+    }
+  }
+}
