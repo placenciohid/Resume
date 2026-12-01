@@ -41,7 +41,7 @@ I delivered Atlantic Aluminium collections reporting, an **hourly receivables-ag
 
 **[Case study & public implementation →](projects/commercial-reporting/)**
 
-Further professional cases: [Process improvement and delivery at BHP](projects/process-improvement/) · [Completed cash-forecasting trial](projects/cash-forecasting/).
+Further professional cases: [Process improvement and delivery at BHP](projects/process-improvement/) · [Cash-forecasting trial and dated invoice example](projects/cash-forecasting/).
 
 Professional outcomes and public-example results are identified separately in each case. The search benchmark uses attributed SciFact records; the forecasting, planning and collections companions use fictional inputs.
 
@@ -62,10 +62,18 @@ Professional outcomes and public-example results are identified separately in ea
 
 ## Run the examples
 
-Eight compact references run on Python 3.10+ with no packages or accounts:
+Start from a local copy of the repository:
+
+```bash
+git clone https://github.com/placenciohid/Resume.git
+cd Resume
+```
+
+Nine compact references run on Python 3.10+ with no packages or accounts:
 
 ```bash
 python projects/forecasting/demo.py
+python projects/cash-forecasting/demo.py
 python projects/commercial-reporting/demo.py
 python projects/knowledge-search/demo.py
 python projects/optimization/demo.py
@@ -76,7 +84,7 @@ python projects/dynamic-zoom/demo.py
 python -m unittest discover -s tests -v
 ```
 
-For the retrieval benchmark and four maintained real-data analyses, use Python 3.11+ and the optional environment:
+For the retrieval benchmark, product-planning model, figures and four real-data analyses, use Python 3.11+ and the pinned optional environment (CI uses Python 3.13):
 
 ```bash
 python -m pip install -r requirements-analysis.txt
