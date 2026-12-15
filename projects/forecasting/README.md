@@ -1,10 +1,12 @@
 # Production forecasting over a 365-day horizon
 
-At Rio Tinto’s Borates Digital team, I developed a **365-day production forecasting pipeline using a Temporal Fusion Transformer**, with **21% lower forecast error against the prior baseline**. The work supported year-ahead production planning.
+The planning team needed a view of production across the coming year. At Rio Tinto’s Borates Digital team, I developed a **365-day production forecasting pipeline using a Temporal Fusion Transformer**, achieving **21% lower forecast error against the prior baseline**.
+
+My contribution covered data preparation, multi-horizon forecasting and evaluation. The work supported year-ahead production planning; the important comparison was whether the new forecast improved on the existing baseline using information available when each forecast was issued.
 
 ## My contribution and the planning question
 
-I worked on data preparation, the multi-horizon forecasting pipeline and evaluation against the earlier baseline. The horizon matters: historical observations, static attributes and information known in advance have different roles. A future input should only be supplied to a forecast if it would actually be available at the time the forecast is issued.
+The horizon matters: historical observations, static attributes and information known in advance have different roles. A future input should only be supplied to a forecast if it would actually be available at the time the forecast is issued.
 
 The [Temporal Fusion Transformer paper](https://arxiv.org/abs/1912.09363) describes that distinction. The model's parameter count alone does not explain whether its forecast is useful to a planner; evaluation by horizon and against a simple baseline is more informative.
 
