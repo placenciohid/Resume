@@ -1,6 +1,8 @@
 # Collections reporting and historical receivables
 
-In Rio Tinto Commercial Services, I delivered Atlantic Aluminium collections reporting, an **hourly receivables-aging feed**, and customer follow-up views. The work moved recurring review away from assembling separate SAP extracts and into a shared view of balances, credits and exceptions.
+I delivered Atlantic Aluminium collections reporting and an **hourly receivables-aging feed** in Rio Tinto Commercial Services. The shared reporting brought overdue balances, account credits and customer follow-up information together for recurring collection reviews.
+
+The work involved more than presenting SAP data. I worked on the rules that determine which customers and accounting items appear, how balances reconcile to the source report, and how month-end positions remain accurate after later payments. The result was a shared way to review both current balances and historical positions.
 
 ## Rebuilding the report meant rebuilding its rules
 
@@ -22,6 +24,12 @@ The delivered outcome is a recurring reporting and review workflow. Hourly refre
 
 The public companion uses **12 fictional ledger lines**, two companies and two currencies. It includes an invoice that clears after January month end, a future posting, surplus credit, a reused document number and an unresolved source status. It is independent of the internal reports.
 
+### A later payment should not rewrite month end
+
+![Fictional company A, Red account, USD: overdue invoice lines total 1,000 at January 31 and 200 at February 28. The 1,000 line clears on February 10; the separate 200 line becomes overdue in February.](figures/collections-month-end.png)
+
+*Public example, using fictional inputs. Fictional company A, Red account, USD: overdue invoice lines total 1,000 at January 31 and 200 at February 28. The 1,000 line clears on February 10; the separate 200 line becomes overdue in February.*
+
 | January 31 resolved scope | Gross overdue | Full available credit | Credit deducted | Net overdue |
 | --- | ---: | ---: | ---: | ---: |
 | USD | 1,800.00 | 350.00 | 350.00 | 1,450.00 |
@@ -34,7 +42,6 @@ One unresolved line remains in a review queue and the output labels the position
 ### A later clearance must not change an earlier position
 
 For the fictional Red account in company A, the USD invoice cleared on February 10 is open at January 31. Its **1,000.00** overdue balance appears in that earlier position. By February 28, only a different **200.00** invoice remains overdue on that account. The saved output retains both positions and their source-line keys.
-
 
 ## Reproduce the positions
 
@@ -49,5 +56,6 @@ The standard-library implementation uses `Decimal` for amounts and groups credit
 
 The earlier [whole-remittance fixture](demo.py) remains available. It demonstrates exact invoice matching and document-level counting; the newer [payment-review case](https://placenciohid.github.io/work/payment-reconciliation.html) explains why line comparisons, whole-payment review and recorded clearing state should remain separate.
 
-
 [Website case](https://placenciohid.github.io/work/commercial-reporting.html)
+
+Rebuild the figure with the optional analysis environment: `python projects/commercial-reporting/plot.py`. It reads the adjacent saved fictional results.
